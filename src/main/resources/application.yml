@@ -14,13 +14,12 @@ server:
   forward-headers-strategy: framework
 
 jwt:
-  secret: "isko-badal-ke-kam-se-kam-32-characters-ka-random-string-rakho"
+  secret: ${JWT_SECRET}
 
 admin:
     name: Super Admin
     email: ranveer123@gmail.com
     password: ranveer@123
-    phone: "9999999999"
 
 app:
   cors:
