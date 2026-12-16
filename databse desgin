@@ -1,0 +1,14 @@
+users                                  businesses
+├── id            (PK)                 ├── id         (PK)
+├── name                               ├── owner_id   (FK → users.id)
+├── phone         (unique, NULL ok)    ├── name
+├── email         (unique)             ├── type       (GYM/SALON/RESTAURANT)
+├── password      (hash)               ├── active     (admin block kar sake)
+├── role          (ADMIN / OWNER)      └── created_at
+├── active        (admin block kar sake)
+└── created_at
+
+
+Super Admin aur Owner dono users mein hain, farak role ka hai.
+Admin ka phone NULL rahega (MySQL mein NULL kai baar unique column mein aa sakta hai).
+Ek owner ke multiple businesses ho sakte hain, lekin same naam ke 2 nahi.

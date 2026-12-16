@@ -1,0 +1,28 @@
+Check: Phase 1 ka test
+
+App run karo. Console mein Successfully applied 1 migration aur Super Admin created: admin@businessflow.com dikhna chahiye.
+
+#	Test	Expected
+1	POST /api/auth/register (owner, business, GYM)	201, token, role: OWNER
+2	Wahi email capital letters mein	400, "Email already registered"
+3	Login sahi password	200, token
+4	Login galat password	401, "Invalid email or password"
+5	Admin login (admin@businessflow.com / Admin@12345)	200, role: ADMIN, businesses khaali list
+6	GET /api/me bina token	401, "Login required"
+7	GET /api/me token abc ke saath	401, "Invalid token"
+8	GET /api/me sahi token	200, user data
+
+{
+
+  "ownerName": "Ranveer Singh Thakur",
+  "phone": "9876543210",
+  "businessName": "Thakur Fitness Club",
+  "category": "GYM",
+  "email": "owner@gym.com",
+  "password": "123456"
+
+
+}
+
+1. regiter allow
+2.login allow

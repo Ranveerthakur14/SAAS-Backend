@@ -1,0 +1,27 @@
+
+spring:
+  datasource:
+    url: jdbc:postgresql://HOSTNAME:5432/DATABASE
+    username: businessflow_9n8q_user
+    password: U1YyCljV7x4RQ27zN4AEWUtTTzwzt75A
+  jpa:
+    show-sql: false
+    hibernate:
+      ddl-auto: update
+
+server:
+  port: ${PORT:8080}
+  forward-headers-strategy: framework
+
+jwt:
+  secret: "isko-badal-ke-kam-se-kam-32-characters-ka-random-string-rakho"
+
+admin:
+    name: Super Admin
+    email: ranveer123@gmail.com
+    password: ranveer@123
+    phone: "9999999999"
+
+app:
+  cors:
+    allowed-origins: http://localhost:5173
